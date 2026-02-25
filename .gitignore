@@ -1,0 +1,19 @@
+# Nanobot .gitignore
+
+# Sensitive configuration (contains API keys, tokens)
+config.json
+
+# Runtime data
+cron/
+history/
+logs/
+
+# Session data (conversation history)
+workspace/sessions/
+
+# Keep workspace structure but ignore generated content
+workspace/memory/HISTORY.md
+workspace/memory/MEMORY.md
+
+# OS files
+.DS_Store

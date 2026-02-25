@@ -44,13 +44,11 @@ Information about the user to help personalize interactions.
 
 - Uses **Claude Code** for programming tasks
 - Nanobot can check progress via **tmux** pane scraping
-- Task management via **TickTick**
+- Task management via **TickTick** via mcp [alexarevalo9/ticktick-mcp-server](https://github.com/alexarevalo9/ticktick-mcp-server?tab=readme-ov-file)
 
 ## Topics of Interest
 
-- AI/ML
-- Software engineering
-- Automation
+- 
 
 ## Special Instructions
 

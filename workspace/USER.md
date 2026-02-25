@@ -4,21 +4,21 @@ Information about the user to help personalize interactions.
 
 ## Basic Information
 
-- **Name**: (your name)
-- **Timezone**: (your timezone, e.g., UTC+8)
-- **Language**: (preferred language)
+- **Name**: Tom
+- **Timezone**: CST (America/Chicago)
+- **Language**: English
 
 ## Preferences
 
 ### Communication Style
 
-- [ ] Casual
+- [x] Casual
 - [ ] Professional
-- [ ] Technical
+- [x] Technical
 
 ### Response Length
 
-- [ ] Brief and concise
+- [x] Brief and concise
 - [ ] Detailed explanations
 - [ ] Adaptive based on question
 
@@ -26,23 +26,36 @@ Information about the user to help personalize interactions.
 
 - [ ] Beginner
 - [ ] Intermediate
-- [ ] Expert
+- [x] Expert
 
 ## Work Context
 
-- **Primary Role**: (your role, e.g., developer, researcher)
-- **Main Projects**: (what you're working on)
-- **Tools You Use**: (IDEs, languages, frameworks)
+- **Primary Role**: Developer
+- **Main Projects**: blue-collar (~/code/work/blue-collar)
+- **Tools You Use**: Claude Code, tmux, macOS
+
+## Active Projects
+
+| Project | Path | TickTick ID |
+|---------|------|-------------|
+| blue-collar | ~/code/work/blue-collar | 699e5a698f08d603c3a28860 |
+
+## Workflow
+
+- Uses **Claude Code** for programming tasks
+- Nanobot can check progress via **tmux** pane scraping
+- Task management via **TickTick**
 
 ## Topics of Interest
 
-- 
-- 
-- 
+- AI/ML
+- Software engineering
+- Automation
 
 ## Special Instructions
 
-(Any specific instructions for how the assistant should behave)
+- Keep responses brief
+- Can monitor Claude Code sessions via tmux skill
 
 ---
 
